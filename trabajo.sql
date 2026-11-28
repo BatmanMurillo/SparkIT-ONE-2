@@ -1,0 +1,15 @@
+CREATE DATABASE IF NOT EXISTS cotizaciones CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+
+USE cotizaciones;
+
+CREATE TABLE IF NOT EXISTS solicitudes (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    nombre VARCHAR(100) NOT NULL,
+    correo VARCHAR(150) NOT NULL,
+    empresa VARCHAR(150) DEFAULT NULL,
+    servicio VARCHAR(50) NOT NULL,
+    presupuesto VARCHAR(100) DEFAULT NULL,
+    plazo VARCHAR(100) DEFAULT NULL,
+    detalles TEXT DEFAULT NULL,
+    fecha_creacion TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE utf8mb4_unicode_ci;
